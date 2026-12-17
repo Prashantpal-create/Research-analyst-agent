@@ -1,0 +1,14 @@
+name:second
+on: push
+jobs:
+  hello-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "Welcome"
+      - run: echo "hello coder"
+
+  buy-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: "buy"
+      - run: echo "buy coder"
