@@ -1,4 +1,4 @@
-name:second
+name: second
 on: push
 jobs:
   hello-job:
