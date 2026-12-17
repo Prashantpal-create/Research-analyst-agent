@@ -4,11 +4,11 @@ jobs:
   hello-job:
     runs-on: ubuntu-latest
     steps:
-      - name: "Welcome"
+      - name: "Welcome i am learn action"
       - run: echo "hello coder"
 
   buy-job:
     runs-on: ubuntu-latest
     steps:
-      - name: "buy"
+      - name: "buy i am learn action"
       - run: echo "buy coder"
