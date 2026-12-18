@@ -43,7 +43,7 @@ def build_reader_agent():
         tools = [scrape_url]
     )
 
-#writer chain
+# Writer chain
 write_prompt = ChatPromptTemplate.from_messages([
 
     ("system", "You are an expert research writer. Write clear, structured and insightful reports."),
@@ -66,7 +66,7 @@ Be detailed, factual and professional."""),
 
 writer_chain = write_prompt | llm | StrOutputParser()
 
-#critic_chain
+# Critic_chain
 
 critic_prompt = ChatPromptTemplate.from_messages([
     ("system", "You are a sharp and constructive research critic. Be honest and specific."),
