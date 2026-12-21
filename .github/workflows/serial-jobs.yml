@@ -43,7 +43,7 @@ jobs:
         run: python -m py_compile agents.py
 
   validate-pipeline:
-  needs: validate-agents
+    needs: validate-agents
     runs-on: ubuntu-latest
 
     steps:
