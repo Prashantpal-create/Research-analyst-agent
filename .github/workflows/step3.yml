@@ -1,7 +1,7 @@
 name: step3
 on:
   workflow_run:
-    workflow: [step2]
+    workflow: ["step2"]
     types:
       - completed
 
@@ -21,7 +21,7 @@ jobs:
         run: echo "this is a part5 in step3"
 
   part6:
-    needs: [part4, part5]
+    needs: ["part4", "part5"]
     runs-on: ubuntu-latest
 
     steps:

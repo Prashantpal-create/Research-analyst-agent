@@ -1,7 +1,7 @@
 name: step2
 on:
   worklow_run:
-    workflows: [step1]
+    workflows: ["step1"]
     type:
       - completed            #this type contain completed, progress, failed
 
@@ -14,7 +14,7 @@ jobs:
         run: echo "this is a part 1 in step2"
 
   part2:
-    needs: [part1]
+    needs: ["part1"]
     runs-on: ubuntu-latest
 
     steps:

@@ -1,7 +1,7 @@
 name: step1
 on: push
 jobs:
-  this_step1:
+  step1:
     runs-on: ubuntu-latest
 
     steps:
