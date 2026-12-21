@@ -1,5 +1,7 @@
 name: second
-on: push
+on:
+  push:
+  workflow_dispatch:
 jobs:
   hello-job:
     runs-on: ubuntu-latest

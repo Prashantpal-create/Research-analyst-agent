@@ -1,5 +1,5 @@
 name: first workflow
-on: 
+on:
   workflow_dispatch:
 jobs:
   first-job:
@@ -9,4 +9,3 @@ jobs:
         run: echo "hello github i am prashant"
       - name: Bye github action
         run: echo "Bye github i am prashant"
-        
