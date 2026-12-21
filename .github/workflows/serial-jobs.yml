@@ -1,5 +1,5 @@
 name: Sequential jobs
-on: push
+on: workflow_dispatch
 jobs:
   validate-app:
     runs-on: ubuntu-latest
