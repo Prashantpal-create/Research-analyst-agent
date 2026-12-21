@@ -190,7 +190,7 @@ def render_assistant(msg: dict, idx: int):
                 st.markdown("**Reader Agent**")
                 st.markdown(msg["reader"])
 
-    st.markdown(msg["report"])
+    st.markdown(msg["report"])set_pending
 
     st.download_button(
         "⬇  Download report (.md)",
