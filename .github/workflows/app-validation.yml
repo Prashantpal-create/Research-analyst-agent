@@ -1,11 +1,11 @@
 name: app-file-code-validation
 on:
     push:
-    workflow-dispatch:
+    workflow_dispatch:
 
 jobs:
       app-validate:
-        runs-on: ubutun-latest
+        runs-on: ubuntu-latest
 
         steps:
           - name: get-repo-code
@@ -15,4 +15,4 @@ jobs:
             run: test -f app.py
 
           - name: app file is bug free
-            run: python -m app.py
+            run: python -m py_compile app.py
