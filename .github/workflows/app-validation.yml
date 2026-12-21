@@ -1,0 +1,18 @@
+name: app-file-validate
+on:
+    push:
+    workflow-dispatch:
+
+jobs:
+      app-validate:
+        runs-on: Ubutun-latest
+
+        steps:
+          - name: get-repo-code
+            uses: action/checkout@v4
+
+          - name: app file is present
+            run: test -f app.py
+
+          - name: app file is bug free
+            run: node --check app.py
