@@ -1,4 +1,4 @@
-name: app-file-validate
+name: app-file-code-validation
 on:
     push:
     workflow-dispatch:
