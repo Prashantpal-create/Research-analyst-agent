@@ -1,7 +1,7 @@
 name: step3
 on:
   workflow_run:
-    workflow: ["step2"]
+    workflows: ["step2"]
     types:
       - completed
 

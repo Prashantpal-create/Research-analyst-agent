@@ -1,8 +1,8 @@
 name: step2
 on:
-  worklow_run:
+  workflow_run:
     workflows: ["step1"]
-    type:
+    types:
       - completed            #this type contain completed, progress, failed
 
 jobs:
