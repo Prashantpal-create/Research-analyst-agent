@@ -1,0 +1,42 @@
+name: Sequential jobs
+on: push
+jobs:
+  validate-app:
+    - name: get-repo-code
+      uses: actions/checkout/@v7
+
+    - name: validate app.py
+      run: test -f app.py
+
+    - name: validate code in app.py
+      run: python -m py_compile app.py
+
+  validate-tools:
+    - name: get-repo-code
+      uses: actions/checkout@v7
+
+    - name: validate tools.py
+      run: test -f tools.py
+
+    - name: validate code in tools.py
+      run: python -m py_compile tools.py
+
+  validate-agents:
+    - name: get-repo-agents
+      uses: actions/checkout@v7
+
+    - name: validate agents.py
+      run: test -f agents.py
+
+    - name: validate code agents.py
+      run: python -m py_compile agents.py
+
+  validate-pipeline:
+    - name: get-repo-pipeline
+      uses: actions/checkout@v7
+
+    - name: validate pipeline.py
+      run: test -f pipeline.py
+
+    - name: validate code pipeline.py
+      run: python -m py_compile pipeline.py
