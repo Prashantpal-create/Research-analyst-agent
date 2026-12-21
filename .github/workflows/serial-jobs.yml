@@ -1,4 +1,4 @@
-name: Sequential jobs
+name: Sequential jobs.
 on: workflow_dispatch
 jobs:
   validate-app:
