@@ -1,14 +1,12 @@
 name: Validate files
-on:
-    push:
-    workflow_dispatch:
+on: workflow_dispatch
 jobs:
       validate-files:
         runs-on: Ubuntu-latest
 
         steps:
           - name: get-repo-code
-            uses: actions/checkout@v4
+            uses: actions/checkout@v7
 
           - name: validate app file
             run: test -f app.py
