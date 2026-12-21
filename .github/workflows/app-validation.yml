@@ -15,4 +15,4 @@ jobs:
             run: test -f app.py
 
           - name: app file is bug free
-            run: node --check app.py
+            run: python --check app.py
