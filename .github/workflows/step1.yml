@@ -1,0 +1,9 @@
+name: step1
+on: push
+jobs:
+  this_step1:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: this is a step 1
+        run: echo "this is a step 1"
