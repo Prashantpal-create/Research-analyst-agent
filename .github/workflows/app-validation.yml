@@ -5,14 +5,14 @@ on:
 
 jobs:
       app-validate:
-        runs-on: Ubutun-latest
+        runs-on: ubutun-latest
 
         steps:
           - name: get-repo-code
-            uses: action/checkout@v4
+            uses: actions/checkout@v4
 
           - name: app file is present
             run: test -f app.py
 
           - name: app file is bug free
-            run: python --check app.py
+            run: python -m app.py
