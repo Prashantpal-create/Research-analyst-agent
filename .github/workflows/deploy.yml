@@ -1,4 +1,3 @@
-```yaml
 name: Python CI/CD with Vercel
 
 on:
@@ -113,4 +112,3 @@ jobs:
         run: |
           vercel deploy --prebuilt --prod \
           --token=${{ secrets.VERCEL_TOKEN }}
-```
