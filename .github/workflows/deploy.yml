@@ -43,8 +43,8 @@ jobs:
     if: always()
 
     env:
-      VERCEL_ORG_ID: ${{ secrets.team_j66FfqwAJlKE3JIf8P74azne }}
-      VERCEL_PROJECT_ID: ${{ secrets.prj_0BhBNqT2R9JHBv4tgkSwYlMuOz3D }}
+      VERCEL_ORG_ID: ${{ secrets.ORGID }}
+      VERCEL_PROJECT_ID: ${{ secrets.PROJECTID }}
       VERCEL_TOKEN: ${{ secrets.RESEARCH_VERSEL_AGENT }}
 
     steps:
@@ -63,12 +63,12 @@ jobs:
         run: |
           vercel pull --yes \
           --environment=production \
-          --token=${{ secrets.VERCEL_TOKEN }}
+          --token=${{ secrets.RESEARCH_VERSEL_AGENT }}
 
       - name: Build Application
         run: |
           vercel build --prod \
-          --token=${{ secrets.VERCEL_TOKEN }}
+          --token=${{ secrets.RESEARCH_VERSEL_AGENT }}
 
       - name: Upload Build Artifact
         uses: actions/upload-artifact@v4
@@ -86,8 +86,8 @@ jobs:
     if: always()
 
     env:
-      VERCEL_ORG_ID: ${{ secrets.team_j66FfqwAJlKE3JIf8P74azne }}
-      VERCEL_PROJECT_ID: ${{ secrets.prj_0BhBNqT2R9JHBv4tgkSwYlMuOz3D }}
+      VERCEL_ORG_ID: ${{ secrets.ORGID }}
+      VERCEL_PROJECT_ID: ${{ secrets.PROJECTID }}
       VERCEL_TOKEN: ${{ secrets.RESEARCH_VERSEL_AGENT }}
 
     steps:
@@ -111,4 +111,4 @@ jobs:
       - name: Deploy Application
         run: |
           vercel deploy --prebuilt --prod \
-          --token=${{ secrets.VERCEL_TOKEN }}
+          --token=${{ secrets.RESEARCH_VERSEL_AGENT }}
